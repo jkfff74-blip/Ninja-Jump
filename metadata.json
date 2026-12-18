@@ -1,0 +1,6 @@
+{
+  "name": "Coin Run",
+  "description": "A fast-paced 2D endless runner arcade game with power-ups, unlockable runners, dynamic parallax worlds, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
